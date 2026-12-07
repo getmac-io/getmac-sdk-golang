@@ -1,5 +1,7 @@
 # getmac-sdk-golang
 
+[![Builds Powered by GetMac](https://getmac.io/badge.svg)](https://getmac.io)
+
 Golang SDK for [GetMac](https://getmac.io) API.
 
 This SDK provides a convenient way to interact with the GetMac API, allowing you to manage virtual machines, projects, and more.
